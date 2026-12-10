@@ -1,0 +1,8 @@
+{
+  "description": "A monthly budget and finance control app in Portuguese where the user adds income, expenses and a monthly budget, with summaries and charts.",
+  "entry": "client/dist/index.html",
+  "name": "Orçamento Mensal",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "orcamento-mensal"
+}
